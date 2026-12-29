@@ -22,8 +22,17 @@ Gaz i biegi działają same.
 
 Żółte tablice zapowiadają ostry zakręt: trzy kwadraty to około 150 m, dwa 100 m, jeden 50 m.
 
+## Ikona na telefonie
+
+Otwórz grę z linku w przeglądarce telefonu, a potem:
+
+- **iPhone (Safari):** Udostępnij → Do ekranu początkowego
+- **Android (Chrome):** menu ⋮ → Dodaj do ekranu głównego
+
+Gra uruchomi się wtedy na pełnym ekranie, bez paska przeglądarki.
+
 ## Uruchomienie
 
-Cała gra to jeden plik `index.html`. Wystarczy go pobrać i otworzyć w przeglądarce, bez instalowania czegokolwiek. Internet jest potrzebny tylko do pobrania kroju pisma; bez niego gra użyje zastępczego.
+Cała gra to jeden plik `index.html` (folder `ikony` i manifest służą tylko do ikony na telefonie). Wystarczy go pobrać i otworzyć w przeglądarce, bez instalowania czegokolwiek. Internet jest potrzebny tylko do pobrania kroju pisma; bez niego gra użyje zastępczego.
 
 Rekordy, nick i postęp mistrzostw zapisują się w przeglądarce, na danym urządzeniu.

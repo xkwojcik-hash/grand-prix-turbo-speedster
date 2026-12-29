@@ -1,0 +1,20 @@
+{
+  "name": "Grand Prix Turbo Speedster",
+  "short_name": "Speedster",
+  "lang": "pl",
+  "description": "Retro wyścigi w stylu automatów z lat 80.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#2a1231",
+  "theme_color": "#2a1231",
+  "categories": ["games"],
+  "icons": [
+    { "src": "ikony/ikona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikony/ikona-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "ikony/maska-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
