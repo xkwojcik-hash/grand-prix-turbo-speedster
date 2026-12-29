@@ -1,0 +1,29 @@
+# Grand Prix Turbo Speedster
+
+Retro wyścigi w stylu automatów z lat 80.: pseudo-3D, widok zza samochodu, kwalifikacje i wyścig z siedmioma rywalami tej samej klasy.
+
+![Wyścig na Skiathos](podglad.png)
+
+## Co jest w grze
+
+- **8 aut w 5 klasach:** Retro Bolid 82, Carro da Corsa, Blitz Turbo, Carro Pesante, Speedstar Rocket, Lady Grace, Road King 60 i Pandzioszka, każde w pięciu kolorach
+- **7 tras:** Toskania, Tatry, Paryż, Jantar, Osuchów, Rzym i Skiathos
+- **Losowa pogoda**, która może się zmienić w trakcie wyścigu
+- **Pojedynczy wyścig lub mistrzostwa** na punkty, z możliwością dokończenia później
+
+## Sterowanie
+
+Gaz i biegi działają same.
+
+| | Skręt | Hamulec | Pauza |
+|---|---|---|---|
+| Telefon | kierownica pod lewym kciukiem | przycisk po prawej | przycisk Pauza |
+| Komputer | strzałki lewo i prawo (lub A i D) | strzałka w dół, S lub spacja | P lub Esc |
+
+Żółte tablice zapowiadają ostry zakręt: trzy kwadraty to około 150 m, dwa 100 m, jeden 50 m.
+
+## Uruchomienie
+
+Cała gra to jeden plik `index.html`. Wystarczy go pobrać i otworzyć w przeglądarce, bez instalowania czegokolwiek. Internet jest potrzebny tylko do pobrania kroju pisma; bez niego gra użyje zastępczego.
+
+Rekordy, nick i postęp mistrzostw zapisują się w przeglądarce, na danym urządzeniu.
