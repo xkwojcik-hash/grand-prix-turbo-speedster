@@ -9,7 +9,8 @@ Retro wyścigi w stylu automatów z lat 80.: pseudo-3D, widok zza samochodu, kwa
 - **8 aut w 5 klasach:** Retro Bolid 82, Carro da Corsa, Blitz Turbo, Carro Pesante, Speedstar Rocket, Lady Grace, Road King 60 i Pandzioszka, każde w pięciu kolorach
 - **7 tras:** Toskania, Tatry, Paryż, Jantar, Osuchów, Rzym i Skiathos
 - **Losowa pogoda**, która może się zmienić w trakcie wyścigu
-- **Pojedynczy wyścig lub mistrzostwa** na punkty, z możliwością dokończenia później
+- **Grand Prix:** turniej na wszystkich siedmiu trasach po kolei, tym samym autem. Punkty za miejsca: 10, 8, 6, 5, 4, 3, 2, 1. Turniej można przerwać i dokończyć później
+- **Pojedynczy wyścig** na wybranej trasie
 
 ## Sterowanie
 
@@ -35,4 +36,4 @@ Gra uruchomi się wtedy na pełnym ekranie, bez paska przeglądarki.
 
 Cała gra to jeden plik `index.html` (folder `ikony` i manifest służą tylko do ikony na telefonie). Wystarczy go pobrać i otworzyć w przeglądarce, bez instalowania czegokolwiek. Internet jest potrzebny tylko do pobrania kroju pisma; bez niego gra użyje zastępczego.
 
-Rekordy, nick i postęp mistrzostw zapisują się w przeglądarce, na danym urządzeniu.
+Rekordy, nick i postęp Grand Prix zapisują się w przeglądarce, na danym urządzeniu.
